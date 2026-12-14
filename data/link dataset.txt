@@ -1,0 +1,1 @@
+data diambil pada https://www.kaggle.com/datasets/drowsyng/medicines-dataset/data
