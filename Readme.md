@@ -4,7 +4,7 @@
 
 Paket ini menggabungkan kode pengolahan data, pelatihan model, visualisasi node graph, hasil yang sudah tersedia, dan laporan dalam satu folder `main`. Untuk melihat gambar atau menjalankan ulang visualisasi, gunakan notebook 03 atau skrip visualisasi; pelatihan model tidak perlu diulang.
 
-Laporan yang sudah memuat gambar dan pembahasannya tersedia pada [Laporan_GSD_Kelompok5.docx](laporan/Laporan_GSD_Kelompok5.docx).
+Laporan yang sudah memuat gambar dan pembahasannya tersedia pada [Laporan_GSD_Kelompok5.docx](https://docs.google.com/document/d/1_mGQ1bAtBPe0NA_qoS8NVUGqCT9fbrhy/edit?usp=sharing&ouid=101404098140936388281&rtpof=true&sd=true).
 
 ## 1. Isi proyek
 
