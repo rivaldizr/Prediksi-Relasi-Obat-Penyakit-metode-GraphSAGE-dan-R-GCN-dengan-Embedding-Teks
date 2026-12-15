@@ -2,7 +2,7 @@
 
 Proyek mata kuliah Graf Sains Data (GSD), Kelompok 5.
 
-Proyek ini memodelkan data obat sebagai graf heterogen, lalu membandingkan **Heterogeneous GraphSAGE** dan **R-GCN** untuk *link prediction* relasi **Medicine – treats – Disease** pada skenario **transduktif** dan **induktif**.
+Proyek ini memodelkan data obat sebagai graf heterogen, lalu membandingkan **Heterogeneous GraphSAGE** dan **R-GCN** untuk *link prediction* relasi **Medicine – Disease** pada skenario **transduktif** dan **induktif**.
 
 ## Struktur Proyek
 
