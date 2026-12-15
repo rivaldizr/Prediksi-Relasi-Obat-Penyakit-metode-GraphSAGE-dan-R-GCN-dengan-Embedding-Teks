@@ -78,9 +78,8 @@ Proyek ini memodelkan data obat sebagai graf heterogen, lalu membandingkan **Het
 
 | Komponen | Jumlah |
 |---|---|
-| Node | 32.219 |
-| Record relasi arah asli | 185.545 |
-| Busur tersimpan (termasuk busur balik) | 371.090 |
+| Node | 31.398 |
+|Jumlah edge utama | 156.037 |
 
 | Relasi | Sumber informasi |
 |---|---|
